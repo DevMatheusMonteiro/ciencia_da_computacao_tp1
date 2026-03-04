@@ -1,0 +1,62 @@
+===Tempo de execução para construção das estruturas de dados=====
+
+Hash Table: 0.000032
+Pilha: 0.000010
+Fila: 0.000009
+
+===================================================
+
+===Tempo de execução para acesso a dados=====
+
+====Posições a serem acessadas: 1, 100, 200, 300 e última posição====
+
+===Hash Table===
+
+Posição 1: 100.log - Tempo de execução: 0.000001
+Posição 100: 190.log - Tempo de execução: 0.000000
+Posição 200: 280.log - Tempo de execução: 0.000000
+Posição 300: 370.log - Tempo de execução: 0.000000
+Última: 9.log - Tempo de execução: 0.000000
+
+==================
+===Pilha===
+
+Posição 1: 100.log - Tempo de execução: 0.000031
+Posição 100: 190.log - Tempo de execução: 0.000023
+Posição 200: 280.log - Tempo de execução: 0.000018
+Posição 300: 370.log - Tempo de execução: 0.000013
+Última 9.log - Tempo de execução: 0.000000
+
+==================
+===Fila===
+
+Posição 1: 100.log - Tempo de execução: 0.000000
+Posição 100: 190.log - Tempo de execução: 0.000031
+Posição 200: 280.log - Tempo de execução: 0.000028
+Posição 300: 370.log - Tempo de execução: 0.000052
+Última 9.log - Tempo de execução: 0.000057
+
+==================
+
+===================================================
+
+===Tempo de execução para inserção e remoção=====
+
+===Hash Table===
+
+Tempo de execução inserção: 0.000001
+Tempo de execução remoção: 0.000001
+
+==================
+===Pilha===
+
+Tempo de execução inserção: 0.000000
+Tempo de execução remoção: 0.000000
+
+==================
+===Fila===
+
+Tempo de execução inserção: 0.000000
+Tempo de execução remoção: 0.000001
+
+==================

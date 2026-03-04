@@ -1,0 +1,6 @@
+Resultado do Tempo de Execução dos Algoritmos de Ordenação
+----------------------------------------------------
+
+Tempo de execução Bubble Sort: 0.092868
+Tempo de execução Selection Sort: 0.079096
+Tempo de execução Insertion Sort: 0.000267
